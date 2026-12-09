@@ -102,8 +102,7 @@ La persistencia local se gestiona a través del contenedor `crudviewmodel` defin
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/](https://github.com/)<tu-usuario>/EJ2026FULLCRUD.git
-   cd EJ2026FULLCRUD
+   git clone [https://github.com/AnaKMLopez/estudiantes-fullcrud.git]
    ```
 2. Abre el proyecto en Xcode:
    ```bash
